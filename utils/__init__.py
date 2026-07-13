@@ -34,6 +34,7 @@ from .markowitz import (
     tangency_portfolio_weights,
     target_minimum_variance_weights,
 )
+from .monte_carlo import MonteCarloEstimate, monte_carlo_european_price
 from .sharpe_ratio import (
     SharpeEstimate,
     autocorrelation_adjusted_sharpe_ratio,
@@ -45,6 +46,7 @@ __all__ = [
     "CAPMEstimate",
     "EuropeanOptionInputs",
     "FamaFrenchEstimate",
+    "MonteCarloEstimate",
     "SharpeEstimate",
     "autocorrelation_adjusted_sharpe_ratio",
     "binary_kelly_fraction",
@@ -60,6 +62,7 @@ __all__ = [
     "estimate_sharpe_ratio",
     "fama_french_expected_return",
     "kelly_portfolio_weights",
+    "monte_carlo_european_price",
     "portfolio_beta",
     "quadratic_log_growth",
     "rolling_sharpe_ratio",
