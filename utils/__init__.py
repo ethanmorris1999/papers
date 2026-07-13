@@ -13,15 +13,25 @@ from .capm import (
     portfolio_beta,
     security_market_line,
 )
+from .fama_french import (
+    FamaFrenchEstimate,
+    construct_smb_hml,
+    estimate_fama_french,
+    fama_french_expected_return,
+)
 
 __all__ = [
     "CAPMEstimate",
     "EuropeanOptionInputs",
+    "FamaFrenchEstimate",
     "black_scholes_delta",
     "black_scholes_price",
     "capm_expected_return",
+    "construct_smb_hml",
     "d1_d2",
     "estimate_capm",
+    "estimate_fama_french",
+    "fama_french_expected_return",
     "portfolio_beta",
     "security_market_line",
 ]
