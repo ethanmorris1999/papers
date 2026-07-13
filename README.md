@@ -1,6 +1,6 @@
 # Papers
 
-A study repository for foundational quantitative-finance papers and reproducible Python walkthroughs. The worked topics are the Black--Scholes model, CAPM, and the Fama--French three-factor model; the remaining directories are ready for future implementations.
+A study repository for foundational quantitative-finance papers and reproducible Python walkthroughs. The worked topics are the Black--Scholes model, CAPM, Markowitz mean--variance portfolio selection, and the Fama--French three-factor model; the remaining directories are ready for future implementations.
 
 ## Quick start
 
@@ -11,7 +11,7 @@ uv sync
 uv run jupyter nbclassic
 ```
 
-Open a notebook under `papers/black-scholes/`, `papers/capm/`, or `papers/fama-french-model/`, then run its cells from top to bottom. The interactive controls work in the nbclassic frontend used by Juno Connect.
+Open a notebook under `papers/black-scholes/`, `papers/capm/`, `papers/markowitz-variance/`, or `papers/fama-french-model/`, then run its cells from top to bottom. The interactive controls work in the nbclassic frontend used by Juno Connect.
 
 Run the checks with:
 
@@ -46,6 +46,9 @@ papers/
 │   ├── capm/
 │   │   ├── capm_walkthrough.ipynb
 │   │   └── capm_next_steps.ipynb
+│   ├── markowitz-variance/
+│   │   ├── markowitz_walkthrough.ipynb
+│   │   └── markowitz_next_steps.ipynb
 │   └── fama-french-model/
 │       ├── fama_french_walkthrough.ipynb
 │       └── fama_french_next_steps.ipynb
@@ -64,6 +67,11 @@ papers/
 
 - `capm_walkthrough.ipynb` develops the model from diversification and the market portfolio, distinguishes the Capital Market Line from the Security Market Line, prices systematic risk with beta, and includes an interactive SML.
 - `capm_next_steps.ipynb` estimates beta and Jensen’s alpha from reproducible simulated returns, quantifies classical sampling uncertainty, explores rolling instability and cross-sectional noise, and diagnoses an omitted factor.
+
+## Markowitz notebooks
+
+- `markowitz_walkthrough.ipynb` develops portfolio expected return and variance from asset means and covariances, shows how correlation governs diversification, maps the long-only attainable set, computes the efficient frontier, and includes an interactive target-return allocation.
+- `markowitz_next_steps.ipynb` estimates inputs from reproducible simulated returns, measures plug-in and bootstrap instability, compares unrestricted and long-only portfolios, illustrates simple input shrinkage, and derives the tangency portfolio after adding a risk-free asset.
 
 ## Fama--French notebooks
 
