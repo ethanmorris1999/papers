@@ -46,7 +46,6 @@ papers/
 │   └── capm/
 │       ├── capm_walkthrough.ipynb
 │       └── capm_next_steps.ipynb
-├── scripts/                        # Reproducible notebook builders
 ├── tests/                          # Fast checks for shared implementations
 ├── utils/                          # Reusable methods and data classes
 ├── pyproject.toml                  # Runtime and development dependencies
