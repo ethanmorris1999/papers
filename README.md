@@ -1,0 +1,55 @@
+# Papers
+
+A study repository for foundational quantitative-finance papers and reproducible Python walkthroughs. The first worked topic is the Black--Scholes model; the remaining directories are ready for future implementations.
+
+## Quick start
+
+Requires Python 3.11+ and [`uv`](https://docs.astral.sh/uv/).
+
+```bash
+uv sync
+uv run jupyter lab
+```
+
+Open `papers/black-scholes/black_scholes_walkthrough.ipynb`, then run the cells from top to bottom. The sliders require a widget-capable Jupyter frontend such as JupyterLab.
+
+Run the checks with:
+
+```bash
+uv run pytest
+uv run ruff check .
+```
+
+## Library
+
+| Topic | Foundational reading | Local file | Source |
+| --- | --- | --- | --- |
+| Black--Scholes | Fischer Black and Myron Scholes (1973), *The Pricing of Options and Corporate Liabilities* | `papers/black-scholes/black-scholes-1973.pdf` | [Princeton-hosted scan](https://www.cs.princeton.edu/courses/archive/fall09/cos323/papers/black_scholes73.pdf), [DOI](https://doi.org/10.1086/260062) |
+| CAPM | William F. Sharpe (1964), *Capital Asset Prices: A Theory of Market Equilibrium Under Conditions of Risk* | `papers/capm/sharpe-1964.pdf` | [Archived scan](https://r.jordan.im/download/investing/sharpe1964.pdf), [DOI](https://doi.org/10.1111/j.1540-6261.1964.tb02865.x) |
+| Kelly criterion | John L. Kelly Jr. (1956), *A New Interpretation of Information Rate* | `papers/kelly-criterion/kelly-1956.pdf` | [Princeton-hosted scan](https://www.princeton.edu/~wbialek/rome/refs/kelly_56.pdf), [DOI](https://doi.org/10.1002/j.1538-7305.1956.tb03809.x) |
+| Sharpe ratio | William F. Sharpe (1966), *Mutual Fund Performance* | `papers/sharpe-ratio/sharpe-1966.pdf` | [Author-hosted reprint](https://web.stanford.edu/~wfsharpe/art/mfp.pdf), [DOI](https://doi.org/10.1086/294846) |
+| Markowitz variance | Harry Markowitz (1952), *Portfolio Selection* | `papers/markowitz-variance/markowitz-1952.pdf` | [Berkeley-hosted scan](https://traders.berkeley.edu/papers/Markowitz.pdf), [DOI](https://doi.org/10.1111/j.1540-6261.1952.tb01525.x) |
+| Monte Carlo pricing | Phelim P. Boyle (1977), *Options: A Monte Carlo Approach* | `papers/monte-carlo-pricing/boyle-1977.pdf` | [Archived scan](https://rybn.org/ANTI/ADMXI/documentation/ALGORITHM_DOCUMENTATION/HEIDIX/FINANCIAL_ECONOMETRICS/MONTE_CARLO/1976_Options_A_Monte_Carlo_Approach.pdf), [DOI](https://doi.org/10.1016/0304-405X(77)90005-8) |
+| Fama--French model | Eugene F. Fama and Kenneth R. French (1993), *Common Risk Factors in the Returns on Stocks and Bonds* | `papers/fama-french-model/fama-french-1993.pdf` | [Duke-hosted scan](https://people.duke.edu/~charvey/Teaching/BA453_2004/FF_Common_risk.pdf), [DOI](https://doi.org/10.1016/0304-405X(93)90023-5) |
+| Value at risk | Gregory P. Hopper (1996), *Value at Risk: A New Methodology for Measuring Portfolio Risk* | `papers/value-at-risk/hopper-1996.pdf` | [Federal Reserve Bank of Philadelphia PDF](https://www.philadelphiafed.org/-/media/frbp/assets/economy/articles/business-review/1996/july-august/brja96gh.pdf), [catalog entry](https://www.fedinprint.org/item/fedpbr/32146) |
+
+The PDFs are included for personal study and retain their original notices. Check the publisher or host terms before redistributing them.
+
+## Repository layout
+
+```text
+papers/
+├── papers/                         # One directory per research topic
+│   └── black-scholes/
+│       └── black_scholes_walkthrough.ipynb
+├── tests/                          # Fast checks for shared implementations
+├── utils/                          # Reusable methods and data classes
+├── pyproject.toml                  # Runtime and development dependencies
+└── uv.lock                         # Reproducible dependency lockfile
+```
+
+## Black--Scholes walkthrough
+
+The notebook starts from geometric Brownian motion, applies Itô's lemma, constructs the delta-hedged portfolio, derives the Black--Scholes PDE, and recovers the European call and put formulas through risk-neutral valuation. It then prices a simple contract, checks put--call parity, and provides interactive sliders for spot, strike, maturity, rate, volatility, and dividend yield.
+
+This repository is educational and does not provide investment advice.
