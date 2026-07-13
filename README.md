@@ -1,6 +1,6 @@
 # Papers
 
-A study repository for foundational quantitative-finance papers and reproducible Python walkthroughs. The first worked topic is the Black--Scholes model; the remaining directories are ready for future implementations.
+A study repository for foundational quantitative-finance papers and reproducible Python walkthroughs. The worked topics are the Black--Scholes model and CAPM; the remaining directories are ready for future implementations.
 
 ## Quick start
 
@@ -11,7 +11,7 @@ uv sync
 uv run jupyter nbclassic
 ```
 
-Open either notebook under `papers/black-scholes/`, then run its cells from top to bottom. The interactive controls work in the nbclassic frontend used by Juno Connect.
+Open a notebook under `papers/black-scholes/` or `papers/capm/`, then run its cells from top to bottom. The interactive controls work in the nbclassic frontend used by Juno Connect.
 
 Run the checks with:
 
@@ -40,9 +40,13 @@ The PDFs are included for personal study and retain their original notices. Chec
 ```text
 papers/
 ├── papers/                         # One directory per research topic
-│   └── black-scholes/
-│       ├── black_scholes_walkthrough.ipynb
-│       └── black_scholes_next_steps.ipynb
+│   ├── black-scholes/
+│   │   ├── black_scholes_walkthrough.ipynb
+│   │   └── black_scholes_next_steps.ipynb
+│   └── capm/
+│       ├── capm_walkthrough.ipynb
+│       └── capm_next_steps.ipynb
+├── scripts/                        # Reproducible notebook builders
 ├── tests/                          # Fast checks for shared implementations
 ├── utils/                          # Reusable methods and data classes
 ├── pyproject.toml                  # Runtime and development dependencies
@@ -53,5 +57,10 @@ papers/
 
 - `black_scholes_walkthrough.ipynb` starts from geometric Brownian motion, applies Itô's lemma, constructs the delta-hedged portfolio, derives the Black--Scholes PDE, and recovers the European call and put formulas through risk-neutral valuation. It then prices a simple contract, checks put--call parity, and provides interactive pricing controls.
 - `black_scholes_next_steps.ipynb` compares the closed form with binomial and Monte Carlo prices, derives and verifies the Greeks, solves for implied volatility, explores volatility surfaces and Heston dynamics, and simulates discrete delta hedging with transaction costs.
+
+## CAPM notebooks
+
+- `capm_walkthrough.ipynb` develops the model from diversification and the market portfolio, distinguishes the Capital Market Line from the Security Market Line, prices systematic risk with beta, and includes an interactive SML.
+- `capm_next_steps.ipynb` estimates beta and Jensen’s alpha from reproducible simulated returns, quantifies classical sampling uncertainty, explores rolling instability and cross-sectional noise, and diagnoses an omitted factor.
 
 This repository is educational and does not provide investment advice.
