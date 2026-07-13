@@ -8,10 +8,10 @@ Requires Python 3.11+ and [`uv`](https://docs.astral.sh/uv/).
 
 ```bash
 uv sync
-uv run jupyter lab
+uv run jupyter nbclassic
 ```
 
-Open `papers/black-scholes/black_scholes_walkthrough.ipynb`, then run the cells from top to bottom. The sliders require a widget-capable Jupyter frontend such as JupyterLab.
+Open either notebook under `papers/black-scholes/`, then run its cells from top to bottom. The interactive controls work in the nbclassic frontend used by Juno Connect.
 
 Run the checks with:
 
@@ -41,15 +41,17 @@ The PDFs are included for personal study and retain their original notices. Chec
 papers/
 ├── papers/                         # One directory per research topic
 │   └── black-scholes/
-│       └── black_scholes_walkthrough.ipynb
+│       ├── black_scholes_walkthrough.ipynb
+│       └── black_scholes_next_steps.ipynb
 ├── tests/                          # Fast checks for shared implementations
 ├── utils/                          # Reusable methods and data classes
 ├── pyproject.toml                  # Runtime and development dependencies
 └── uv.lock                         # Reproducible dependency lockfile
 ```
 
-## Black--Scholes walkthrough
+## Black--Scholes notebooks
 
-The notebook starts from geometric Brownian motion, applies Itô's lemma, constructs the delta-hedged portfolio, derives the Black--Scholes PDE, and recovers the European call and put formulas through risk-neutral valuation. It then prices a simple contract, checks put--call parity, and provides interactive sliders for spot, strike, maturity, rate, volatility, and dividend yield.
+- `black_scholes_walkthrough.ipynb` starts from geometric Brownian motion, applies Itô's lemma, constructs the delta-hedged portfolio, derives the Black--Scholes PDE, and recovers the European call and put formulas through risk-neutral valuation. It then prices a simple contract, checks put--call parity, and provides interactive pricing controls.
+- `black_scholes_next_steps.ipynb` compares the closed form with binomial and Monte Carlo prices, derives and verifies the Greeks, solves for implied volatility, explores volatility surfaces and Heston dynamics, and simulates discrete delta hedging with transaction costs.
 
 This repository is educational and does not provide investment advice.
