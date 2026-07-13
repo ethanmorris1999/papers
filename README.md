@@ -1,6 +1,6 @@
 # Papers
 
-A study repository for foundational quantitative-finance papers and reproducible Python walkthroughs. The worked topics are the Black--Scholes model, CAPM, the Kelly criterion, Markowitz mean--variance portfolio selection, the Sharpe ratio, and the Fama--French three-factor model; the remaining directories are ready for future implementations.
+A study repository for foundational quantitative-finance papers and reproducible Python walkthroughs. The worked topics are the Black--Scholes model, CAPM, the Kelly criterion, Markowitz mean--variance portfolio selection, Monte Carlo option pricing, the Sharpe ratio, and the Fama--French three-factor model; the remaining directories are ready for future implementations.
 
 ## Quick start
 
@@ -11,7 +11,7 @@ uv sync
 uv run jupyter nbclassic
 ```
 
-Open a notebook under `papers/black-scholes/`, `papers/capm/`, `papers/kelly-criterion/`, `papers/markowitz-variance/`, `papers/sharpe-ratio/`, or `papers/fama-french-model/`, then run its cells from top to bottom. The interactive controls work in the nbclassic frontend used by Juno Connect.
+Open a notebook under `papers/black-scholes/`, `papers/capm/`, `papers/kelly-criterion/`, `papers/markowitz-variance/`, `papers/monte-carlo-pricing/`, `papers/sharpe-ratio/`, or `papers/fama-french-model/`, then run its cells from top to bottom. The interactive controls work in the nbclassic frontend used by Juno Connect.
 
 Run the checks with:
 
@@ -52,6 +52,9 @@ papers/
 │   ├── markowitz-variance/
 │   │   ├── markowitz_walkthrough.ipynb
 │   │   └── markowitz_next_steps.ipynb
+│   ├── monte-carlo-pricing/
+│   │   ├── monte_carlo_walkthrough.ipynb
+│   │   └── monte_carlo_next_steps.ipynb
 │   ├── sharpe-ratio/
 │   │   ├── sharpe_ratio_walkthrough.ipynb
 │   │   └── sharpe_ratio_next_steps.ipynb
@@ -83,6 +86,11 @@ papers/
 
 - `markowitz_walkthrough.ipynb` develops portfolio expected return and variance from asset means and covariances, shows how correlation governs diversification, maps the long-only attainable set, computes the efficient frontier, and includes an interactive target-return allocation.
 - `markowitz_next_steps.ipynb` estimates inputs from reproducible simulated returns, measures plug-in and bootstrap instability, compares unrestricted and long-only portfolios, illustrates simple input shrinkage, and derives the tangency portfolio after adding a risk-free asset.
+
+## Monte Carlo pricing notebooks
+
+- `monte_carlo_walkthrough.ipynb` develops Boyle's risk-neutral simulation estimator, reports sampling uncertainty, checks convergence to Black--Scholes, and demonstrates antithetic and control variates with interactive pricing controls.
+- `monte_carlo_next_steps.ipynb` moves from terminal prices to full paths, prices Asian and barrier claims, diagnoses discrete-monitoring bias, estimates Greeks with common random numbers, and compares pseudorandom with scrambled Sobol sampling.
 
 ## Sharpe ratio notebooks
 
