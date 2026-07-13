@@ -19,6 +19,14 @@ from .fama_french import (
     estimate_fama_french,
     fama_french_expected_return,
 )
+from .markowitz import (
+    PortfolioMoments,
+    global_minimum_variance_weights,
+    long_only_minimum_variance_weights,
+    portfolio_moments,
+    tangency_portfolio_weights,
+    target_minimum_variance_weights,
+)
 
 __all__ = [
     "CAPMEstimate",
@@ -34,4 +42,10 @@ __all__ = [
     "fama_french_expected_return",
     "portfolio_beta",
     "security_market_line",
+    "PortfolioMoments",
+    "global_minimum_variance_weights",
+    "long_only_minimum_variance_weights",
+    "portfolio_moments",
+    "tangency_portfolio_weights",
+    "target_minimum_variance_weights",
 ]
