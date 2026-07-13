@@ -1,6 +1,6 @@
 # Papers
 
-A study repository for foundational quantitative-finance papers and reproducible Python walkthroughs. The worked topics are the Black--Scholes model, CAPM, Markowitz mean--variance portfolio selection, and the Fama--French three-factor model; the remaining directories are ready for future implementations.
+A study repository for foundational quantitative-finance papers and reproducible Python walkthroughs. The worked topics are the Black--Scholes model, CAPM, Markowitz mean--variance portfolio selection, the Sharpe ratio, and the Fama--French three-factor model; the remaining directories are ready for future implementations.
 
 ## Quick start
 
@@ -11,7 +11,7 @@ uv sync
 uv run jupyter nbclassic
 ```
 
-Open a notebook under `papers/black-scholes/`, `papers/capm/`, `papers/markowitz-variance/`, or `papers/fama-french-model/`, then run its cells from top to bottom. The interactive controls work in the nbclassic frontend used by Juno Connect.
+Open a notebook under `papers/black-scholes/`, `papers/capm/`, `papers/markowitz-variance/`, `papers/sharpe-ratio/`, or `papers/fama-french-model/`, then run its cells from top to bottom. The interactive controls work in the nbclassic frontend used by Juno Connect.
 
 Run the checks with:
 
@@ -49,6 +49,9 @@ papers/
 │   ├── markowitz-variance/
 │   │   ├── markowitz_walkthrough.ipynb
 │   │   └── markowitz_next_steps.ipynb
+│   ├── sharpe-ratio/
+│   │   ├── sharpe_ratio_walkthrough.ipynb
+│   │   └── sharpe_ratio_next_steps.ipynb
 │   └── fama-french-model/
 │       ├── fama_french_walkthrough.ipynb
 │       └── fama_french_next_steps.ipynb
@@ -72,6 +75,11 @@ papers/
 
 - `markowitz_walkthrough.ipynb` develops portfolio expected return and variance from asset means and covariances, shows how correlation governs diversification, maps the long-only attainable set, computes the efficient frontier, and includes an interactive target-return allocation.
 - `markowitz_next_steps.ipynb` estimates inputs from reproducible simulated returns, measures plug-in and bootstrap instability, compares unrestricted and long-only portfolios, illustrates simple input shrinkage, and derives the tangency portfolio after adding a risk-free asset.
+
+## Sharpe ratio notebooks
+
+- `sharpe_ratio_walkthrough.ipynb` rebuilds Sharpe's reward-to-variability measure from periodic excess returns and total volatility, explains consistent annualization, compares stylized funds, demonstrates idealized leverage invariance, and includes an interactive capital-allocation-line explorer.
+- `sharpe_ratio_next_steps.ipynb` bootstraps estimation uncertainty, examines rolling regimes, adjusts annualization for serial correlation, contrasts equal-Sharpe distributions with different tails and compound growth, and demonstrates multiple-testing selection bias.
 
 ## Fama--French notebooks
 
