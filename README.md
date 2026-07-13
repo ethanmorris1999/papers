@@ -1,6 +1,6 @@
 # Papers
 
-A study repository for foundational quantitative-finance papers and reproducible Python walkthroughs. The worked topics are the Black--Scholes model and CAPM; the remaining directories are ready for future implementations.
+A study repository for foundational quantitative-finance papers and reproducible Python walkthroughs. The worked topics are the Black--Scholes model, CAPM, and the Fama--French three-factor model; the remaining directories are ready for future implementations.
 
 ## Quick start
 
@@ -11,7 +11,7 @@ uv sync
 uv run jupyter nbclassic
 ```
 
-Open a notebook under `papers/black-scholes/` or `papers/capm/`, then run its cells from top to bottom. The interactive controls work in the nbclassic frontend used by Juno Connect.
+Open a notebook under `papers/black-scholes/`, `papers/capm/`, or `papers/fama-french-model/`, then run its cells from top to bottom. The interactive controls work in the nbclassic frontend used by Juno Connect.
 
 Run the checks with:
 
@@ -43,9 +43,12 @@ papers/
 │   ├── black-scholes/
 │   │   ├── black_scholes_walkthrough.ipynb
 │   │   └── black_scholes_next_steps.ipynb
-│   └── capm/
-│       ├── capm_walkthrough.ipynb
-│       └── capm_next_steps.ipynb
+│   ├── capm/
+│   │   ├── capm_walkthrough.ipynb
+│   │   └── capm_next_steps.ipynb
+│   └── fama-french-model/
+│       ├── fama_french_walkthrough.ipynb
+│       └── fama_french_next_steps.ipynb
 ├── tests/                          # Fast checks for shared implementations
 ├── utils/                          # Reusable methods and data classes
 ├── pyproject.toml                  # Runtime and development dependencies
@@ -61,5 +64,10 @@ papers/
 
 - `capm_walkthrough.ipynb` develops the model from diversification and the market portfolio, distinguishes the Capital Market Line from the Security Market Line, prices systematic risk with beta, and includes an interactive SML.
 - `capm_next_steps.ipynb` estimates beta and Jensen’s alpha from reproducible simulated returns, quantifies classical sampling uncertainty, explores rolling instability and cross-sectional noise, and diagnoses an omitted factor.
+
+## Fama--French notebooks
+
+- `fama_french_walkthrough.ipynb` constructs SMB and HML from the six size/book-to-market portfolios, estimates market, size, and value exposures, compares the three-factor model with CAPM, decomposes an illustrative expected return, and includes an interactive factor-loading explorer.
+- `fama_french_next_steps.ipynb` quantifies classical coefficient uncertainty, diagnoses omitted factors through CAPM residuals, tracks a simulated regime change with rolling regressions, reconciles average-return attribution, and compares factor-shock sensitivities across exposure regimes.
 
 This repository is educational and does not provide investment advice.
