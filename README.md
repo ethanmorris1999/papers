@@ -1,6 +1,6 @@
 # Papers
 
-A study repository for foundational quantitative-finance papers and reproducible Python walkthroughs. The worked topics are the Black--Scholes model, CAPM, the Kelly criterion, Markowitz mean--variance portfolio selection, the Sharpe ratio, and the Fama--French three-factor model; the remaining directories are ready for future implementations.
+A study repository for foundational quantitative-finance papers and reproducible Python walkthroughs. The worked topics are the Black--Scholes model, CAPM, the Kelly criterion, Markowitz mean--variance portfolio selection, the Sharpe ratio, Monte Carlo option pricing, the Fama--French three-factor model, and Value at Risk.
 
 ## Quick start
 
@@ -11,7 +11,7 @@ uv sync
 uv run jupyter nbclassic
 ```
 
-Open a notebook under `papers/black-scholes/`, `papers/capm/`, `papers/kelly-criterion/`, `papers/markowitz-variance/`, `papers/sharpe-ratio/`, or `papers/fama-french-model/`, then run its cells from top to bottom. The interactive controls work in the nbclassic frontend used by Juno Connect.
+Open a notebook in any topic directory under `papers/`, then run its cells from top to bottom. The interactive controls work in the nbclassic frontend used by Juno Connect.
 
 Run the checks with:
 
@@ -55,9 +55,15 @@ papers/
 │   ├── sharpe-ratio/
 │   │   ├── sharpe_ratio_walkthrough.ipynb
 │   │   └── sharpe_ratio_next_steps.ipynb
-│   └── fama-french-model/
-│       ├── fama_french_walkthrough.ipynb
-│       └── fama_french_next_steps.ipynb
+│   ├── monte-carlo-pricing/
+│   │   ├── monte_carlo_walkthrough.ipynb
+│   │   └── monte_carlo_next_steps.ipynb
+│   ├── fama-french-model/
+│   │   ├── fama_french_walkthrough.ipynb
+│   │   └── fama_french_next_steps.ipynb
+│   └── value-at-risk/
+│       ├── value_at_risk_walkthrough.ipynb
+│       └── value_at_risk_next_steps.ipynb
 ├── tests/                          # Fast checks for shared implementations
 ├── utils/                          # Reusable methods and data classes
 ├── pyproject.toml                  # Runtime and development dependencies
@@ -93,5 +99,15 @@ papers/
 
 - `fama_french_walkthrough.ipynb` constructs SMB and HML from the six size/book-to-market portfolios, estimates market, size, and value exposures, compares the three-factor model with CAPM, decomposes an illustrative expected return, and includes an interactive factor-loading explorer.
 - `fama_french_next_steps.ipynb` quantifies classical coefficient uncertainty, diagnoses omitted factors through CAPM residuals, tracks a simulated regime change with rolling regressions, reconciles average-return attribution, and compares factor-shock sensitivities across exposure regimes.
+
+## Monte Carlo pricing notebooks
+
+- `monte_carlo_walkthrough.ipynb` builds risk-neutral Monte Carlo pricing from discounted payoff expectations, measures square-root convergence, compares crude, antithetic, and control-variate estimators, reproduces Boyle's discrete-dividend example, and includes an interactive precision explorer.
+- `monte_carlo_next_steps.ipynb` validates repeated-run convergence, maps variance-reduction efficiency across strikes, prices an arithmetic Asian call with a geometric control, simulates jump diffusion, and studies volatility uncertainty.
+
+## Value at Risk notebooks
+
+- `value_at_risk_walkthrough.ipynb` defines VaR with an explicit horizon and confidence level, compares constant and EWMA volatility, shows the role of covariance, contrasts delta-normal with full-revaluation option VaR, and includes an interactive horizon/correlation explorer.
+- `value_at_risk_next_steps.ipynb` compares normal, EWMA, historical, and Student-t Monte Carlo estimates; adds expected shortfall; backtests rolling exceptions; and contrasts model VaR with illustrative stress and liquidity losses.
 
 This repository is educational and does not provide investment advice.

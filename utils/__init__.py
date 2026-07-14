@@ -34,17 +34,31 @@ from .markowitz import (
     tangency_portfolio_weights,
     target_minimum_variance_weights,
 )
+from .monte_carlo import (
+    MonteCarloEstimate,
+    monte_carlo_discrete_dividend_call,
+    monte_carlo_european_price,
+)
 from .sharpe_ratio import (
     SharpeEstimate,
     autocorrelation_adjusted_sharpe_ratio,
     estimate_sharpe_ratio,
     rolling_sharpe_ratio,
 )
+from .value_at_risk import (
+    ewma_covariance,
+    expected_shortfall,
+    historical_var,
+    normal_var,
+    portfolio_volatility,
+    var_exceptions,
+)
 
 __all__ = [
     "CAPMEstimate",
     "EuropeanOptionInputs",
     "FamaFrenchEstimate",
+    "MonteCarloEstimate",
     "SharpeEstimate",
     "autocorrelation_adjusted_sharpe_ratio",
     "binary_kelly_fraction",
@@ -58,9 +72,16 @@ __all__ = [
     "estimate_capm",
     "estimate_fama_french",
     "estimate_sharpe_ratio",
+    "ewma_covariance",
+    "expected_shortfall",
     "fama_french_expected_return",
     "kelly_portfolio_weights",
+    "historical_var",
+    "monte_carlo_discrete_dividend_call",
+    "monte_carlo_european_price",
+    "normal_var",
     "portfolio_beta",
+    "portfolio_volatility",
     "quadratic_log_growth",
     "rolling_sharpe_ratio",
     "security_market_line",
@@ -70,4 +91,5 @@ __all__ = [
     "portfolio_moments",
     "tangency_portfolio_weights",
     "target_minimum_variance_weights",
+    "var_exceptions",
 ]
